@@ -8,5 +8,5 @@
   * For example, trying all combinations of k-mer sizes 24, 32, 40 and window sizes 100, 250, 500
 
 ## Information about threads
-* The minimizer generation step (`indexlr`) is threaded within ntLink
+* The minimizer generation step of ntLink (`indexlr`) is multi-threaded
   * This step uses a maximimum of 5 threads
