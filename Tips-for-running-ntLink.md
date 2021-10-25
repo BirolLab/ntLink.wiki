@@ -6,3 +6,7 @@
   * w (window size): 100-500
 * These values can be optimized using a grid search
   * For example, trying all combinations of k-mer sizes 24, 32, 40 and window sizes 100, 250, 500
+
+## Information about threads
+* The minimizer generation step (`indexlr`) is threaded within ntLink
+  * This step uses a maximimum of 5 threads
