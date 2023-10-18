@@ -30,5 +30,5 @@ Format: tab-separated
 * Column 8: Target start (0-based)
 * Column 9: Target end (0-based)
 * Column 10: Number of minimizer mappings/matches
-* Column 11: Mmapping block length on contig
+* Column 11: Mapping block length on contig
 * Column 12: Always 255 (indicating missing mapping quality)
